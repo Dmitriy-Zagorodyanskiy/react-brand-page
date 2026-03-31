@@ -1,23 +1,16 @@
+import "./App.css"
+import Navigation from "./components/Navigation";
+import HeroSection from "./components/Hero";
+
 const App = () => {
 
     return (
         <div>
-        <nav>
-            <div className="logo">
-                <img src="/images/brand-logo.png" alt="" />
-            </div>
-
-            <ul>
-                <li href='#'>Menu</li>
-                <li href='#'>Location</li>
-                <li href='#'>About</li>
-                <li href='#'>Contact</li>
-            </ul>
-
-            <button>login</button>
-        </nav>
-    </div>
+            <Navigation />
+            <HeroSection />
+        </div>
     );
 
 };
+
 export default App;
